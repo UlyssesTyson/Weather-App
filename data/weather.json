@@ -5,35 +5,32 @@
   },
   "weather": [
     {
-      "id": 500,
-      "main": "Rain",
-      "description": "light rain",
-      "icon": "10d"
+      "id": 803,
+      "main": "Clouds",
+      "description": "broken clouds",
+      "icon": "04n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 11.29,
-    "feels_like": 10.9,
-    "temp_min": 10.33,
-    "temp_max": 12.13,
-    "pressure": 1016,
-    "humidity": 93,
-    "sea_level": 1016,
-    "grnd_level": 1014
+    "temp": 9.44,
+    "feels_like": 6.16,
+    "temp_min": 8.66,
+    "temp_max": 9.91,
+    "pressure": 1020,
+    "humidity": 90,
+    "sea_level": 1020,
+    "grnd_level": 1018
   },
-  "visibility": 6000,
+  "visibility": 8000,
   "wind": {
-    "speed": 6.17,
-    "deg": 40
-  },
-  "rain": {
-    "1h": 0.18
+    "speed": 7.2,
+    "deg": 30
   },
   "clouds": {
     "all": 75
   },
-  "dt": 1796775327,
+  "dt": 1796824002,
   "sys": {
     "type": 2,
     "id": 268395,
@@ -45,5 +42,5 @@
   "id": 1850144,
   "name": "Tokyo",
   "cod": 200,
-  "_last_updated_utc": "2026-12-09T00:23:57.065Z"
+  "_last_updated_utc": "2026-12-09T13:50:16.015Z"
 }
